@@ -65,7 +65,7 @@ pub mod indicators;
 pub use indicators::{
     ExponentialMovingAverageCross, ExponentialMovingAverageCrossOutput, MeanReversionChannel,
     MeanReversionChannelOutput, NormalizedAverageTrueRange, NormalizedAverageTrueRangeOutput,
-    StochasticOscillator, StochasticOscillatorOutput,
+    ParabolicSar, ParabolicSarOutput, StochasticOscillator, StochasticOscillatorOutput,
 };
 
 mod traits;

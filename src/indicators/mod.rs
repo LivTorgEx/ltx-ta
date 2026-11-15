@@ -84,5 +84,8 @@ pub use self::on_balance_volume::OnBalanceVolume;
 mod movement;
 pub use self::movement::{Movement, MovementDirection, MovementOutput};
 
+mod parabolic_sar;
+pub use self::parabolic_sar::{ParabolicSar, ParabolicSarOutput};
+
 mod mean_reversion_channel;
 pub use mean_reversion_channel::{MeanReversionChannel, MeanReversionChannelOutput};
