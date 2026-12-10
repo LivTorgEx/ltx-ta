@@ -30,8 +30,8 @@ use serde::{Deserialize, Serialize};
 /// # Example
 ///
 /// ```
-/// use ta::indicators::FastStochastic;
-/// use ta::Next;
+/// use ltx_ta::indicators::FastStochastic;
+/// use ltx_ta::Next;
 ///
 /// let mut stoch = FastStochastic::new(5).unwrap();
 /// assert_eq!(stoch.next(20.0), 50.0);

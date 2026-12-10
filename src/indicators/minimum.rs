@@ -14,8 +14,8 @@ use serde::{Deserialize, Serialize};
 /// # Example
 ///
 /// ```
-/// use ta::indicators::Minimum;
-/// use ta::Next;
+/// use ltx_ta::indicators::Minimum;
+/// use ltx_ta::Next;
 ///
 /// let mut min = Minimum::new(3).unwrap();
 /// assert_eq!(min.next(10.0), 10.0);

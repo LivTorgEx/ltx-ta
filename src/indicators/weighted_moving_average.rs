@@ -23,8 +23,8 @@ use serde::{Deserialize, Serialize};
 /// # Example
 ///
 /// ```
-/// use ta::indicators::WeightedMovingAverage;
-/// use ta::Next;
+/// use ltx_ta::indicators::WeightedMovingAverage;
+/// use ltx_ta::Next;
 ///
 /// let mut wma = WeightedMovingAverage::new(3).unwrap();
 /// assert_eq!(wma.next(10.0), 10.0);

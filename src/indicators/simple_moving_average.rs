@@ -24,8 +24,8 @@ use serde::{Deserialize, Serialize};
 /// # Example
 ///
 /// ```
-/// use ta::indicators::SimpleMovingAverage;
-/// use ta::Next;
+/// use ltx_ta::indicators::SimpleMovingAverage;
+/// use ltx_ta::Next;
 ///
 /// let mut sma = SimpleMovingAverage::new(3).unwrap();
 /// assert_eq!(sma.next(10.0), 10.0);

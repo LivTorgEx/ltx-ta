@@ -28,8 +28,8 @@ use serde::{Deserialize, Serialize};
 /// # Example
 ///
 /// ```
-/// use ta::indicators::OnBalanceVolume;
-/// use ta::{Next, DataItem};
+/// use ltx_ta::indicators::OnBalanceVolume;
+/// use ltx_ta::{Next, DataItem};
 ///
 /// let mut obv = OnBalanceVolume::new();
 ///

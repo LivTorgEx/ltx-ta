@@ -1,4 +1,8 @@
-# Technical Analysis for Rust (ta)
+# ltx-ta
+
+LivTorgEx technical analysis crate, forked from [ta-rs](https://github.com/greyblake/ta-rs) (MIT, Sergey Potapov). The upstream README follows.
+
+## Technical Analysis for Rust (ta)
 
 [![Build Status](https://img.shields.io/travis/greyblake/ta-rs)](https://travis-ci.org/greyblake/ta-rs)
 [![Crates.io](https://img.shields.io/crates/v/ta)](https://crates.io/crates/ta)
@@ -28,8 +32,8 @@ ta = "0.4.0"
 Example:
 
 ```rust
-use ta::indicators::ExponentialMovingAverage;
-use ta::Next;
+use ltx_ta::indicators::ExponentialMovingAverage;
+use ltx_ta::Next;
 
 // it can return an error, when an invalid length is passed (e.g. 0)
 let mut ema = ExponentialMovingAverage::new(3).unwrap();

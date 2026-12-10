@@ -1,6 +1,6 @@
-use ta::indicators::ExponentialMovingAverage as Ema;
-use ta::DataItem;
-use ta::Next;
+use ltx_ta::indicators::ExponentialMovingAverage as Ema;
+use ltx_ta::DataItem;
+use ltx_ta::Next;
 
 fn main() {
     let mut ema = Ema::new(9).unwrap();

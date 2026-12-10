@@ -31,8 +31,8 @@ use serde::{Deserialize, Serialize};
 /// # Example
 ///
 /// ```
-/// use ta::indicators::MovingAverageConvergenceDivergence as Macd;
-/// use ta::Next;
+/// use ltx_ta::indicators::MovingAverageConvergenceDivergence as Macd;
+/// use ltx_ta::Next;
 ///
 /// let mut macd = Macd::new(3, 6, 4).unwrap();
 ///

@@ -38,8 +38,8 @@ pub struct MovementOutput {
 /// # Example
 ///
 /// ```
-/// use ta::indicators::{Movement, MovementDirection};
-/// use ta::{Next, DataItem};
+/// use ltx_ta::indicators::{Movement, MovementDirection};
+/// use ltx_ta::{Next, DataItem};
 ///
 /// let mut mov = Movement::new();
 ///

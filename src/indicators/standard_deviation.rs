@@ -26,8 +26,8 @@ use serde::{Deserialize, Serialize};
 /// # Example
 ///
 /// ```
-/// use ta::indicators::StandardDeviation;
-/// use ta::Next;
+/// use ltx_ta::indicators::StandardDeviation;
+/// use ltx_ta::Next;
 ///
 /// let mut sd = StandardDeviation::new(3).unwrap();
 /// assert_eq!(sd.next(10.0), 0.0);

@@ -9,8 +9,8 @@ use serde::{Deserialize, Serialize};
 /// # Example
 ///
 /// ```
-/// use ta::DataItem;
-/// use ta::{Open, High, Low, Close, Volume, Buy, Sell};
+/// use ltx_ta::DataItem;
+/// use ltx_ta::{Open, High, Low, Close, Volume, Buy, Sell};
 ///
 /// let item = DataItem::builder()
 ///     .open(20.0)
